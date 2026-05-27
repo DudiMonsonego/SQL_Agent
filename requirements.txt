@@ -1,0 +1,22 @@
+# LangChain core (LCEL-compatible; 1.x uses langchain-classic for SQL chains)
+langchain>=0.3.14
+langchain-core>=0.3.28
+langchain-community>=0.3.14
+langchain-classic>=1.0.0
+
+# Google Gemini integration (free tier)
+langchain-google-genai>=2.0.8
+google-generativeai>=0.8.4
+
+# UI
+streamlit>=1.41.0
+
+# Data & database
+pandas>=2.2.3
+sqlalchemy>=2.0.36
+
+# Configuration
+python-dotenv>=1.0.1
+
+# Testing
+pytest>=8.3.0
